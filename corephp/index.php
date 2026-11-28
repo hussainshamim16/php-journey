@@ -215,15 +215,6 @@ printname("ali",10);
 printname("Zameer",12);
 printname("kaleem",6);
 
-// array in php
-$fruits = ["Apple", "Banana", "Cherry"];
-echo $fruits[0,1,2,]; // Outputs: Apple
-
-// array loop
-foreach ($fruits as $value) {
-  echo "$value <br>";
-}
-
 #return Call
 function username (){
 	return "hussain ";
@@ -236,5 +227,21 @@ echo "Car Name is $carName and Its Color Is $carCol";
 }
 cars("BYD");
 
+#nested Function
+function test (){
+echo "Iam Main Fnc \n";
+	function nester(){
+	echo "Iam Main Nested Fnc";
+	}
+}
+test();
+nester();
+
+#Variable Function
+function FncName (){
+echo "Iam Variable Function \n";
+}
+$FNC = "FncName";
+$FNC();
 
 ?>
