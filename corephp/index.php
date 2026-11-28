@@ -1,4 +1,8 @@
-<?>
+<?php
+// ==========================================
+// 1. PHP TAGS, ECHO & VARIABLES
+// ==========================================
+
 // Hello World
 echo "hello";
 
@@ -15,8 +19,11 @@ $age = 10;
 $color = "green";
 echo $age;
 
-// HTML in PHP and PHP in HTML
-/* Koi bhi HTML tag agar aap echo ke andar "" mein likhenge toh wo chal jayega. */ 
+// ==========================================
+// 2. HTML IN PHP & PHP IN HTML
+// ==========================================
+
+/* Koi bhi HTML tag agar aap echo ke andar "" mein likhenge toh wo chal jayega. */
 echo "<h1 style='color: red'>hello i am " . $name . "</h1>";
 echo "<h1 style='color: red'>hello i am " . $name . "</h1>";
 ?>
@@ -24,9 +31,13 @@ echo "<h1 style='color: red'>hello i am " . $name . "</h1>";
 <a href="#" style="color: <?php echo $color; ?>">my age <?php echo $age; ?></a>
 
 <?php
+// ==========================================
+// 3. ERRORS & CONSTANTS IN PHP
+// ==========================================
+
 // PHP mein Errors display karna
-/* Jab bhi PHP ka default error aata hai toh wo black screen par aata hai. 
-Error kya hai yeh screen par dekhne ke liye php.ini file find karni parti hai 
+/* Jab bhi PHP ka default error aata hai toh wo black screen par aata hai.
+Error kya hai yeh screen par dekhne ke liye php.ini file find karni parti hai
 aur wahan display_errors ko ON karna parta hai. */
 
 // Constants in PHP: Kisi value ko store karna jo baad mein update na ho sake.
@@ -41,7 +52,10 @@ define("classes", 19); // Dusra tareeqa
 echo "<br />" . ali;
 echo "<br />" . classes;
 
-// Data Types in PHP
+// ==========================================
+// 4. DATA TYPES & VAR_DUMP()
+// ==========================================
+
 /* Data kis type ka hai, PHP mein 8 main data types hoti hain:
 - string = 'atoz'
 - integer = 110
@@ -57,17 +71,27 @@ echo "<br />";
 
 $userName = "abdull";
 // echo var_dump($userName);
+
 $userage = 20;
 // echo var_dump($userage);
+
 $userCash = 20.21;
 // echo var_dump($userCash);
+
 $userALive = true;
 // echo var_dump($userALive);
+
 $userPhone = null;
 // echo var_dump($userPhone);
+
 $userAccounts = ['ubl', 1200, true, 'meezan bank', 200, false];
 // echo var_dump($userAccounts);
+
 // $userData = new className();
+
+// ==========================================
+// 5. OPERATORS & CONDITIONAL STATEMENTS
+// ==========================================
 
 // Conditional Statements in PHP (if-else)
 if (5 > 7) {
@@ -76,12 +100,7 @@ if (5 > 7) {
     echo "not its disable"; // Syntax error yahan theek kiya gaya hai
 }
 
-// Array aur foreach loop ki practice
-$username = ['ali', 'Bano', 'Chodri', 'Dokra'];
-foreach ($username as $user) {
-    echo $user . "\n";
-}
-
+// Increment / Decrement & Spaceship Operator (<=>)
 $a = 10;
 echo $a++;
 echo $a;
@@ -121,7 +140,7 @@ switch ($city) {
         break;
 }
 
-# Logical Operators
+// Logical Operators
 $userClass = 12;
 $userAge = 17;
 $userRoll = 12;
@@ -133,13 +152,22 @@ if ($userAge > $userClass && $userEnroll == 18) {
     echo "you are not eligible";
 }
 
-# For Loop
-for ($i = 0; $i <= 10; $i++) {
-    echo "For LOOP !!";
-    echo "\n";
+// ==========================================
+// 6. ARRAYS, LOOPS, BREAK, CONTINUE & GOTO
+// ==========================================
+
+// Array aur foreach loop ki practice
+$username = ['ali', 'Bano', 'Chodri', 'Dokra'];
+foreach ($username as $user) {
+    echo $user . "\n";
 }
 
-# Loop with Break
+// For Loop
+for ($i = 0; $i <= 10; $i++) {
+    echo "For LOOP !!\n";
+}
+
+// Loop with Break
 $user_need = 5;
 for ($v = 0; $v <= 10; $v++) {
     echo "BREAK" . $v . "\n";
@@ -148,7 +176,7 @@ for ($v = 0; $v <= 10; $v++) {
     }
 }
 
-# Loop with Continue
+// Loop with Continue
 $skip_value = 5;
 for ($B = 0; $B <= 10; $B++) {
     if ($B == $skip_value) {
@@ -157,91 +185,97 @@ for ($B = 0; $B <= 10; $B++) {
     echo "CONTINUE" . $B . "\n";
 }
 
-# Nested Loop
+// Nested Loop
 for ($A = 1; $A <= 3; $A++) {
     for ($B = 1; $B <= 3; $B++) {
         echo "First $A Second $B \n";
     }
 }
 
-# While Loop
+// While Loop
 $count = 1;
 while ($count <= 5) {
     echo "The number is: $count <br>";
     $count++; // Increment the counter to avoid an infinite loop
 }
 
-# do while Loop
+// do-while Loop (Positive)
 $count = 1;
 do {
     echo "Number: $count\n";
     $count++;
 } while ($count <= 5);
 
-# do Negative 
+// do-while Loop (Negative / Decrement)
 $counter = 10;
 do {
     echo "Number Minus: $counter\n";
     $counter--;
 } while ($counter > 0);
 
-# goto statement 
-$name = 'ali';
-$age = 20;
-if($name == 'ali' or $age == 20){
-	echo ("std kei information dee jaa rhi hey ");
-	goto abc;
+// goto statement
+$stdName = 'ali';
+$stdAge = 20;
+if ($stdName == 'ali' or $stdAge == 20) {
+    echo "std kei information dee jaa rhi hey ";
+    goto abc;
 }
-echo ("\nbaad ka code");
-echo ("\nbaad ka code");
-echo ("\nbaad ka code");
-echo ("\nbaad ka code");
-echo ("\n");
+echo "\nbaad ka code";
+echo "\nbaad ka code";
+echo "\nbaad ka code";
+echo "\nbaad ka code";
+echo "\n";
+
 abc:
-echo ("$name aike acha larka hey ! wo $age saal ka hey .");
+echo "$stdName aike acha larka hey ! wo $stdAge saal ka hey .";
 
-# simple with parameterize function
-function printClass($class){
-	echo "ye sab $class my hey \n";
-}
-function printname($nammm,$cls){
-	echo "mera name $nammm hey \n";
-	printClass($cls);
-}
-function htmloopp($color,$username){
-	echo "<h2 style="color: $color">$username</h2>";
-}
-printname("ali",10);
-printname("Zameer",12);
-printname("kaleem",6);
+// ==========================================
+// 7. FUNCTIONS IN PHP
+// ==========================================
 
-#return Call
-function username (){
-	return "hussain ";
+// Simple with Parameterized Function
+function printClass($class) {
+    echo "ye sab $class my hey \n";
 }
-echo "hello Iam ". username() ;
 
-#default parameters
-function cars ($carName,$carCol="Gray"){
-echo "Car Name is $carName and Its Color Is $carCol";
+function printname($nammm, $cls) {
+    echo "mera name $nammm hey \n";
+    printClass($cls);
+}
+
+function htmloopp($color, $username) {
+    echo "<h2 style='color: $color'>$username</h2>";
+}
+
+printname("ali", 10);
+printname("Zameer", 12);
+printname("kaleem", 6);
+
+// Return Call
+function username() {
+    return "hussain ";
+}
+echo "hello Iam " . username();
+
+// Default Parameters
+function cars($carName, $carCol = "Gray") {
+    echo "Car Name is $carName and Its Color Is $carCol";
 }
 cars("BYD");
 
-#nested Function
-function test (){
-echo "Iam Main Fnc \n";
-	function nester(){
-	echo "Iam Main Nested Fnc";
-	}
+// Nested Function
+function test() {
+    echo "Iam Main Fnc \n";
+    function nester() {
+        echo "Iam Main Nested Fnc";
+    }
 }
 test();
 nester();
 
-#Variable Function
-function FncName (){
-echo "Iam Variable Function \n";
+// Variable Function
+function FncName() {
+    echo "Iam Variable Function \n";
 }
 $FNC = "FncName";
 $FNC();
-
-?>
