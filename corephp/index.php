@@ -224,4 +224,12 @@ foreach ($fruits as $value) {
   echo "$value <br>";
 }
 
+#return Call
+function username (){
+	return "hussain ";
+}
+echo "hello Iam ". username() ;
+
+
+
 ?>
