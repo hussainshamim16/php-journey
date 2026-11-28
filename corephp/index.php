@@ -230,6 +230,11 @@ function username (){
 }
 echo "hello Iam ". username() ;
 
+#default parameters
+function cars ($carName,$carCol="Gray"){
+echo "Car Name is $carName and Its Color Is $carCol";
+}
+cars("BYD");
 
 
 ?>
