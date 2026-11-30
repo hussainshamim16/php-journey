@@ -279,3 +279,9 @@ function FncName() {
 }
 $FNC = "FncName";
 $FNC();
+
+$user = [
+    "name" => "Alice",
+    "role" => "Developer"
+];
+echo $user["role"]; // Outputs: Developer
