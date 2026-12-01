@@ -285,3 +285,27 @@ $user = [
     "role" => "Developer"
 ];
 echo $user["role"]; // Outputs: Developer
+
+#10 basic php pre build function 
+$yamaha = "car";
+echo strlen($yamaha);// string kei length 3
+echo "\n";
+var_dump($yamaha); // variable ka data type find karney key liye
+echo "\n";
+echo date("d"); // day init
+echo date("l"); // day words of day
+echo date("m"); // month numaric of day
+echo date("M"); // month words of day
+echo date("Y"); // year
+echo "\n";
+// echo phpinfo(); // all about current php version
+echo "\n";
+echo is_string($yamaha); // agger hey to 1 nhi to empty
+echo "\n";
+echo rand(); // random value key liy
+echo "\n";
+echo substr($yamaha,1);
+echo "\n";
+echo "before";
+die(); // execution rokny key liye
+echo "after";
