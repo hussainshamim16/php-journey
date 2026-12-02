@@ -280,12 +280,6 @@ function FncName() {
 $FNC = "FncName";
 $FNC();
 
-$user = [
-    "name" => "Alice",
-    "role" => "Developer"
-];
-echo $user["role"]; // Outputs: Developer
-
 #10 basic php pre build function 
 $yamaha = "car";
 echo strlen($yamaha);// string kei length 3
@@ -309,3 +303,33 @@ echo "\n";
 echo "before";
 die(); // execution rokny key liye
 echo "after";
+
+
+# 2 ways on difine array in php 
+$userClasses = array("12th",9,10);
+$users = ["alimUddin","shamimUddin","Hussain","hasnain","honain","shamim","uddin"];
+
+#print array 
+//echo $users[0]; // array hamesha 0 sey start hota hy !
+
+#all element loop mey print karvany ka tarika 
+// for($user = 0; $user<count($users); $user++){
+// 	echo $users[$user];
+// }
+
+# FOREACH LOOP ARRAY KEY ANDER USE HOTI HEY
+foreach ($users as $user) {
+    if($user === "hasnain"){
+        continue; // if hasnain per skip karvana hey 
+    }
+    echo "\n". $user;
+    if($user === "honain"){
+        break; // if honain per loop break karvana hey 
+    }
+}
+
+#for each second sentex
+$colors = array("red","green","blue");
+foreach($colors as $color):
+echo "\n". $color;
+endforeach
