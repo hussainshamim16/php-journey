@@ -333,3 +333,17 @@ $colors = array("red","green","blue");
 foreach($colors as $color):
 echo "\n". $color;
 endforeach
+
+#Associative nested array (most common for records)
+$users = [
+    [
+        "name" => "Ali",
+        "role" => "Admin",
+        "skills" => ["PHP", "SQL"]
+    ],
+    [
+        "name" => "Sara",
+        "role" => "Editor",
+        "skills" => ["HTML", "CSS"]
+    ]
+];
