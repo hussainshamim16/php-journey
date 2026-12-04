@@ -347,3 +347,12 @@ $users = [
         "skills" => ["HTML", "CSS"]
     ]
 ];
+# Outer loop gets the parent key and the inner array
+foreach ($users as $userId => $details) {
+    echo "ID: $userId\n";
+    
+    // Inner loop gets the key-value pairs inside the child array
+    foreach ($details as $key => $value) {
+        echo "  $key: $value\n";
+    }
+}
