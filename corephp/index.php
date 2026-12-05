@@ -350,6 +350,15 @@ $users = [
 # Outer loop gets the parent key and the inner array
 foreach ($users as $userId => $details) {
     echo "ID: $userId\n";
+
+    // 2. Create individual objects (Instances)
+$car1 = new Car("Toyota", "White");
+$car2 = new Car("Honda", "Black");
+
+// 3. Use the objects
+echo $car1->describe(); // Output: This is a White Toyota.
+echo $car2->brand;      // Output: Honda
+?>
     
     // Inner loop gets the key-value pairs inside the child array
     foreach ($details as $key => $value) {
