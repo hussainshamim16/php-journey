@@ -334,34 +334,17 @@ foreach($colors as $color):
 echo "\n". $color;
 endforeach
 
-#Associative nested array (most common for records)
-$users = [
-    [
-        "name" => "Ali",
-        "role" => "Admin",
-        "skills" => ["PHP", "SQL"]
-    ],
-    [
-        "name" => "Sara",
-        "role" => "Editor",
-        "skills" => ["HTML", "CSS"]
-    ]
+#Associative Array
+$USERR= [
+	"Name" => "Hussain",
+	"AGE" => 10,
+	"CLASS" => 4,
 ];
-# Outer loop gets the parent key and the inner array
-foreach ($users as $userId => $details) {
-    echo "ID: $userId\n";
 
-    // 2. Create individual objects (Instances)
-$car1 = new Car("Toyota", "White");
-$car2 = new Car("Honda", "Black");
+foreach($USERR as $key => $Details):
+echo $key;
+endforeach
 
-// 3. Use the objects
-echo $car1->describe(); // Output: This is a White Toyota.
-echo $car2->brand;      // Output: Honda
 ?>
     
-    // Inner loop gets the key-value pairs inside the child array
-    foreach ($details as $key => $value) {
-        echo "  $key: $value\n";
-    }
-}
+
