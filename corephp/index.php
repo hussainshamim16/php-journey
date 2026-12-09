@@ -345,6 +345,20 @@ foreach($USERR as $key => $Details):
 echo $key;
 endforeach
 
+# Multidimensional Array
+$CLSMates = [
+	[1,"Ahad","2018","GBSS"],
+	[2,"Ubaid","2019","GBSS"],
+	[3,"Manib","2020","GBSS"]
+];
+
+for($q=0;$q<count($CLSMates);$q++){
+	// print_r($CLSMates[$q]);
+	for($w=0;$w<count($CLSMates[$q]);$w++){
+		echo($CLSMates[$q][$w]."\n");
+	}
+}
+
 ?>
     
 
