@@ -360,5 +360,52 @@ for($q=0;$q<count($CLSMates);$q++){
 }
 
 ?>
+#2d Dimensional array with html table
+    <table border=1>
+        <thead>
+            <tr>
+                <td>S.N</td>
+                <td>Name</td>
+                <td>Join Year</td>
+                <td>Scholl</td>
+            </tr>
+        </thead>
+        <tbody>
+            <?php
+              
+              for($e=0;$e<count($CLSMates);$e++){
+                      echo '<tr>';
+                    for($t=0;$t<count($CLSMates[$e]);$t++){
+                        echo '<td>';
+                        echo $CLSMates[$e][$t];
+                        echo '</td>';
+                    }       
+                      echo '</tr>';
+                }
+              
+              ?>
+        </tbody>
+    </table>
+
+<?php 
+#  Multidimensional Associative Array
+
+$Sector = [
+    ["UC"=>2,"Sector"=>"36/B","City"=>"Colambia","State"=>"US"],
+    ["UC"=>8,"Sector"=>"37/A","City"=>"Sonata","State"=>"US"],
+    ["UC"=>8,"Sector"=>"51/C","City"=>"Franklin","State"=>"US"],
+];
+
+foreach($Sector as $UC):
+
+    foreach($UC as $key=> $U):
+        echo "$key . is . $U";
+        echo "</br>";
+    endforeach;
+    echo "</br>";
+    echo "</br>";
+
+endforeach;
+
     
 
