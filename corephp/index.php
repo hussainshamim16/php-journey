@@ -406,6 +406,15 @@ foreach($Sector as $UC):
     echo "</br>";
 
 endforeach;
+foreach($Sector as $UC):
 
+    foreach($UC as $key=> $U):
+        echo "$key . is . $U";
+        echo "</br>";
+    endforeach;
+    echo "</br>";
+    echo "</br>";
+
+endforeach;
     
 
